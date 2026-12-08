@@ -163,7 +163,10 @@
       "shell-quote": "^1.11.0",
       "@fastify/busboy": "^3.2.1",
       "@graphql-tools/executor-legacy-ws": "^1.1.35",
-      "path-to-regexp@2": "^3.3.0"
+      "path-to-regexp@2": "^3.3.0",
+      "cross-spawn": "^7.1.2",
+      "ws@7": "^7.5.14",
+      "ws@8": "^8.23.1"
     }
   }
 }
